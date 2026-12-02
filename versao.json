@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.7.0",
-  "notes": "Menu inicial (Continuar, Nova run, Run diária, Recordes). Run diária com a mesma semente para todos. Ao morrer: reviver com 50% de vida (1 vez por run). Entre ondas: giro grátis e dobrar moedas do chefe. Opção Remover anúncios. Os anúncios e a compra ainda são de teste."
+  "version": "0.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.8.0",
+  "notes": "Arte nova no estilo fantasia pintada: bola de pedra com runas, armas e projéteis pintados, cenário por bioma, slot de madeira com símbolos, molduras de raridade e HUD. Inimigos ainda provisórios."
 }
