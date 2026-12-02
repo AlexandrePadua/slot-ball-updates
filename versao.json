@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.5.0",
-  "notes": "A run agora é salva: se você sair do jogo, ele volta de onde parou (onda, itens, vida e moedas). Se sair no meio de uma onda, ela recomeça com a vida que você tinha."
+  "version": "0.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.6.0",
+  "notes": "Juice: sons em tudo (acertos, moedas, rolos, jackpot), vibração curta nas linhas e longa no jackpot, partículas, câmera lenta e chuva de moedas no jackpot, item voando da slot para o slot de equipamento, inimigos com olhos. Botão Opções para desligar som e vibração."
 }
