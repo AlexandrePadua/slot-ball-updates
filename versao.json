@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.3.0",
-  "notes": "13 itens novos e revisados, sinergias de Fogo, Gelo, Raio, Peso, Sorte e Ganancioso (bônus com 2 e 4 itens), botão ? com as chances da slot."
+  "version": "0.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.4.0",
+  "notes": "Inimigos novos: Divisor (onda 4+), Atirador (onda 7+, a bola bloqueia os tiros) e Curador (onda 9+). Chefes alternam: Guardião com escudo giratório (onda 10, 30...) e Rainha das Gotas (onda 20, 40...)."
 }
