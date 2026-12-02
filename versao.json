@@ -1,5 +1,5 @@
 {
-  "version": "0.16.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.16.0",
-  "notes": "Música e sons novos (tambores por bioma, música de chefe e de menu; golpes, magias, rugidos, Roda e sementes). Inimigos entram por cima da tela. Faixa dramática ao começar e ao vencer cada noite. Giro rápido com barra de progresso, aviso e buffs ativos com tempo restante. Créditos em Opções."
+  "version": "0.16.1",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.16.1",
+  "notes": "O giro rápido agora fica mais caro conforme as noites avançam: cerca de 3 giros por noite em qualquer fase, sem fila longa no fim da run."
 }
