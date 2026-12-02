@@ -1,5 +1,5 @@
 {
-  "version": "0.10.1",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.10.1",
-  "notes": "Arte pintada dos 11 itens novos (ícones e armas na arena)."
+  "version": "0.11.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.11.0",
+  "notes": "Balanceamento: mais Estrelas na slot (mais itens), cura de 20% ao fim de cada onda, começo mais suave, ondas mais curtas e preço do giro acompanhando a onda. Meta: chegar entre as ondas 25 e 40 em 10 a 15 minutos."
 }
