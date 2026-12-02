@@ -1,5 +1,5 @@
 {
-  "version": "0.15.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.15.0",
-  "notes": "Atributos com cor e ícone: Dano, Vida, Armadura, Cadência, Fogo, Água, Raio, Peso, Sorte e Sementes. O popup do item mostra cada efeito com ícone e cor, e com quais sinergias o item combina. Sementes agora aparecem com ícone no lugar da palavra."
+  "version": "0.16.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.16.0",
+  "notes": "Música e sons novos (tambores por bioma, música de chefe e de menu; golpes, magias, rugidos, Roda e sementes). Inimigos entram por cima da tela. Faixa dramática ao começar e ao vencer cada noite. Giro rápido com barra de progresso, aviso e buffs ativos com tempo restante. Créditos em Opções."
 }
