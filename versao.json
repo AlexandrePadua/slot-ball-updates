@@ -1,5 +1,5 @@
 {
-  "version": "0.14.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.14.0",
-  "notes": "Bolsa de 6 itens: com os espaços cheios, o item novo vai para a bolsa, onde junta cópias e funde; toque em BOLSA para equipar ou vender. Coleção no menu: álbum dos 24 itens com a melhor raridade, fusões e jackpots, guardado entre as runs."
+  "version": "0.15.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.15.0",
+  "notes": "Atributos com cor e ícone: Dano, Vida, Armadura, Cadência, Fogo, Água, Raio, Peso, Sorte e Sementes. O popup do item mostra cada efeito com ícone e cor, e com quais sinergias o item combina. Sementes agora aparecem com ícone no lugar da palavra."
 }
