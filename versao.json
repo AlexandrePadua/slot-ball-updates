@@ -1,5 +1,5 @@
 {
-  "version": "0.8.1",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.8.1",
-  "notes": "Espada inicial desvirada (a lâmina aponta para fora) e um pouco maior."
+  "version": "0.8.2",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.8.2",
+  "notes": "Cenários novos mais simples (chão escuro, sem horizonte) para não confundir com os inimigos. Espada inicial desvirada."
 }
