@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.2.0",
-  "notes": "Espada inicial no lugar do tiro, bola mira nos inimigos ao quicar e não fica mais presa num lado. A partir desta versão o jogo avisa quando sai atualização."
+  "version": "0.2.1",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.2.1",
+  "notes": "A espada agora só dá dano quando a lâmina encosta no inimigo (uma vez por passada)."
 }
