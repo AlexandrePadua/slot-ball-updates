@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.4.0",
-  "notes": "Inimigos novos: Divisor (onda 4+), Atirador (onda 7+, a bola bloqueia os tiros) e Curador (onda 9+). Chefes alternam: Guardião com escudo giratório (onda 10, 30...) e Rainha das Gotas (onda 20, 40...)."
+  "version": "0.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.5.0",
+  "notes": "A run agora é salva: se você sair do jogo, ele volta de onde parou (onda, itens, vida e moedas). Se sair no meio de uma onda, ela recomeça com a vida que você tinha."
 }
