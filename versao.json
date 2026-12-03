@@ -1,5 +1,5 @@
 {
-  "version": "0.17.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.17.0",
-  "notes": "Agora é roguelite: parte das sementes de cada run vai para a Reserva; no Altar da Pedra você compra melhorias permanentes (vida, dano, sementes, cura, sorte, giro e espaço inicial). Começa com 13 itens e cada chefe vencido libera novos. Baú de Oferenda enche enquanto você está fora e dobra com anúncio. A run diária continua igual para todos."
+  "version": "0.18.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.18.0",
+  "notes": "Zona infinita: a partir da noite 50 cada inimigo ganha um poder (Veloz, Blindado, Regenera ou Gigante), com brilho colorido. Teto de x4 no multiplicador de dano. Telemetria mínima local (noite da morte, build, giros por pausa, anúncios)."
 }
