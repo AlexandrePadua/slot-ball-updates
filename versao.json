@@ -1,5 +1,5 @@
 {
-  "version": "0.16.1",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.16.1",
-  "notes": "O giro rápido agora fica mais caro conforme as noites avançam: cerca de 3 giros por noite em qualquer fase, sem fila longa no fim da run."
+  "version": "0.17.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.17.0",
+  "notes": "Agora é roguelite: parte das sementes de cada run vai para a Reserva; no Altar da Pedra você compra melhorias permanentes (vida, dano, sementes, cura, sorte, giro e espaço inicial). Começa com 13 itens e cada chefe vencido libera novos. Baú de Oferenda enche enquanto você está fora e dobra com anúncio. A run diária continua igual para todos."
 }
