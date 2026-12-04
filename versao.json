@@ -1,5 +1,5 @@
 {
-  "version": "0.21.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.21.0",
-  "notes": "UI nova: fontes Cinzel e Alegreya, botões pintados em cores (vermelho = ação, verde = seguir, azul = menus) que não esticam, painéis com moldura, faixa que diz o que fazer agora, botão da próxima ação pulsando e animações nos menus."
+  "version": "0.21.1",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.21.1",
+  "notes": "UI nova com a fonte Pirata One nos títulos. Botões pintados em cores, painéis com moldura, faixa que diz o que fazer agora, botão da próxima ação pulsando e animações nos menus."
 }
