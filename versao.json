@@ -1,5 +1,5 @@
 {
-  "version": "0.18.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.18.0",
-  "notes": "Zona infinita: a partir da noite 50 cada inimigo ganha um poder (Veloz, Blindado, Regenera ou Gigante), com brilho colorido. Teto de x4 no multiplicador de dano. Telemetria mínima local (noite da morte, build, giros por pausa, anúncios)."
+  "version": "0.19.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.19.0",
+  "notes": "Poderes novos: Bola de Fogo do Boitatá (explode em área), Armadilha do Caipora (mina terrestre) e Pedras-Eco (uma cópia da bola a cada chefe vencido, até 3)."
 }
