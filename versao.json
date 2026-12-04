@@ -1,5 +1,5 @@
 {
-  "version": "0.20.0",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.20.0",
-  "notes": "Modo AUTO: botão ao lado de Próxima noite. Gira a Roda sozinho enquanto houver sementes, troca o item mais fraco quando sai um mais raro e começa a próxima noite."
+  "version": "0.21.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.21.0",
+  "notes": "UI nova: fontes Cinzel e Alegreya, botões pintados em cores (vermelho = ação, verde = seguir, azul = menus) que não esticam, painéis com moldura, faixa que diz o que fazer agora, botão da próxima ação pulsando e animações nos menus."
 }
