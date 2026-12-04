@@ -1,5 +1,5 @@
 {
-  "version": "0.21.2",
-  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.21.2",
-  "notes": "Botões pequenos (Segurar, AUTO, Opções, ?, velocidade e Girar a Roda) agora têm uma placa compacta pintada, sem as pontas espremidas."
+  "version": "0.22.0",
+  "apkUrl": "https://raw.githubusercontent.com/AlexandrePadua/slot-ball-updates/main/SlotBall.apk?v=0.22.0",
+  "notes": "Balanceamento: inimigos crescem mais devagar (mediana da noite 15 para a 29) e a Roda garante um item depois de 3 giros sem item."
 }
